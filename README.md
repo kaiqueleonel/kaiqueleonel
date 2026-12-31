@@ -10,8 +10,8 @@ Estudante de Engenharia Mecatrônica na UTFPR, campus Guarapuava, com previsão 
 
 <div align="center">
   <a href="https://github.com/kaiqueleonel">
-  <img height="140px"  src="https://github-readme-stats.vercel.app/api?username=kaiqueleonel&show_icons=true&theme=merko"/>
-  <img height="140px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaiqueleonel&layout=compact&langs_count=7&theme=merko"/>
+  <img height="140px" src="profile/stats.svg"/>
+  <img height="140px" src="profile/top-langs.svg"/>
     
 </div>
 
